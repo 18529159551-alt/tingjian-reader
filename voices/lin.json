@@ -1,0 +1,7 @@
+{
+  "name": "林川",
+  "audio": "voices/lin.wav",
+  "transcript": "窗外的雨刚刚停下。把书翻到昨天读过的地方，我们接着读下去。",
+  "origin": "Qwen3-TTS-1.7B-VoiceDesign 原创合成",
+  "instruction": "一位成年男性，声音沉静温暖，标准普通话，有自然的讲述感，语速适中，停顿清晰。"
+}

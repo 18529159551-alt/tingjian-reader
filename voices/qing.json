@@ -1,0 +1,7 @@
+{
+  "name": "清和",
+  "audio": "voices/qing.wav",
+  "transcript": "傍晚的风穿过花园，带来一阵淡淡的清香。我们慢慢走，听一听树叶的声音。",
+  "origin": "Qwen3-TTS-1.7B-VoiceDesign 原创合成",
+  "instruction": "一位成年女性，用自然标准的普通话轻声朗读。声音清亮温和，咬字清晰，语调从容克制，句尾自然收束，避免耳语。"
+}

@@ -1,0 +1,5 @@
+{
+  "model": "runtime/Qwen3-TTS-0.6B-Base",
+  "python": "runtime/python/python.exe",
+  "model17": "runtime/Qwen3-TTS-1.7B-Base"
+}
